@@ -8,7 +8,7 @@ import {
   RouterProvider,
 } from "react-router";
 
-import router from './routes/index.jsx'
+import router from './routes/index'
 
 
 ReactDOM.createRoot(root).render(
